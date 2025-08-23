@@ -5,4 +5,4 @@ title: Faddle
 
 Nothing to see here!
 
-[Faddle 1 Alpha 1](../assets/releases/faddle-1-alpha-1.tar.gz)
+[Download Faddle 1 Alpha 1 (faddle-1-alpha-1.tar.gz)](../assets/releases/faddle-1-alpha-1.tar.gz)
